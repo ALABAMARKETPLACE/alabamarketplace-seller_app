@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "value": "available",
+        "text": "Available"
+    },
+    {
+        "id": 2,
+        "value": "not_available",
+        "text": "Not Available"
+    }
+]

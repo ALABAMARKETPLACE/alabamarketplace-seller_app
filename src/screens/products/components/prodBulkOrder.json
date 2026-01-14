@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "value": "accept",
+        "text": "Accept"
+    },
+    {
+        "id": 2,
+        "value": "not_accept",
+        "text": "Not Accept"
+    }
+]

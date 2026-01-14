@@ -1,0 +1,57 @@
+[
+    {
+        "id": 2,
+        "value": "pending",
+        "text": "Pending",
+        "color": "orange"
+    },
+    {
+        "id": 3,
+        "value": "cancelled",
+        "text": "Cancelled",
+        "color": "#c42328"
+    },
+    {
+        "id": 4,
+        "value": "shipped",
+        "text": "Shipped"
+    },
+    {
+        "id": 5,
+        "value": "out_for_delivery",
+        "text": "Out For Delivery"
+    },
+    {
+        "id": 6,
+        "value": "packed",
+        "text": "Packed"
+    },
+    {
+        "id": 7,
+        "value": "delivered",
+        "text": "Delivered",
+        "color": "green"
+    },
+    {
+        "id": 8,
+        "value": "rejected",
+        "text": "Rejected",
+        "color": "red"
+    },
+    {
+        "id": 9,
+        "value": "processing",
+        "text": "Processing"
+    },
+    {
+        "id": 10,
+        "value": "failed",
+        "text": "Failed",
+        "color": "red"
+    },
+    {
+        "id": 11,
+        "value": "substitution",
+        "text": "Substitution"
+    }
+]

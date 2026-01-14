@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "text": "Order Summary",
+        "value": "order_summary"
+    },
+    {
+        "id": 2,
+        "text": "Settlement Summary",
+        "value": "settlement_summary"
+    },
+    {
+        "id": 3,
+        "text": "Settlement History",
+        "value": "settlement_history"
+    }
+]

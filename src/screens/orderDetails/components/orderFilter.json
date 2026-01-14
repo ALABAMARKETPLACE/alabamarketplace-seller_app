@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "text": "All",
+        "value": null
+    },
+    {
+        "id": 2,
+        "text": "Pending",
+        "value": "pending"
+    },
+    {
+        "id": 3,
+        "text": "Cancelled",
+        "value": "cancelled"
+    },
+    {
+        "id": 4,
+        "text": "Processing",
+        "value": "processing"
+    },
+    {
+        "id": 5,
+        "text": "Delivered",
+        "value": "delivered"
+    },
+    {
+        "id": 6,
+        "text": "Shipped",
+        "value": "shipped"
+    },
+    {
+        "id": 7,
+        "text": "Substitution",
+        "value": "substitution"
+    }
+]
